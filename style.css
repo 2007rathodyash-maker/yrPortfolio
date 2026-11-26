@@ -1,0 +1,141 @@
+/* My first portfolio website - CSS */
+
+body {
+    background-color: #eeeeff;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #333366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 5px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px;
+}
+
+nav a:hover {
+    color: yellow;
+    text-decoration: underline;
+}
+
+.welcome {
+    background-color: lightblue;
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.welcome h1 {
+    color: darkblue;
+}
+
+.button {
+    display: inline-block;
+    background-color: #333399;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #5555bb;
+}
+
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 85%;
+    border: 2px solid #ccccdd;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #333366;
+}
+
+hr {
+    border: 1px solid lightblue;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background-color: #ddddff;
+    border: 1px solid #9999cc;
+    padding: 15px;
+    width: 130px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.project {
+    background-color: #f4f4ff;
+    border: 1px solid #aaaacc;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 5px;
+}
+
+.project h3 {
+    color: #333399;
+}
+
+.small-note {
+    color: #666666;
+    font-size: 14px;
+}
+
+#contact a {
+    color: #333399;
+}
+
+footer {
+    background-color: #333366;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 25px;
+}
+
+/* For mobile screens */
+@media screen and (max-width: 600px) {
+    section {
+        width: 88%;
+        padding: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 5px;
+    }
+
+    .skills {
+        display: block;
+    }
+
+    .skill {
+        width: auto;
+        margin: 10px 0;
+    }
+}
